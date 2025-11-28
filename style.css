@@ -1,0 +1,26 @@
+.h1{
+    background-color: red;
+    text-align: center;
+}
+.p1{
+    color: blue;
+}
+.p1span{
+    color: red;
+    background-color: yellow;
+}
+tr{
+    color: white;
+}
+.tr1{
+    background-color: blueviolet;
+}
+.tr2{
+    background-color: blue;
+}
+.tr3{
+    background-color: green;
+}
+.tr4{
+    background-color: red;
+}
